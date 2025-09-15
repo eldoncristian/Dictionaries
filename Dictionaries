@@ -1,0 +1,29 @@
+var contactList = ["Shaw": "+60123456789", "Akhail": "0223456789"]
+
+print(contactList)
+
+print(contactList.count)
+
+print(contactList.isEmpty)
+
+contactList["Kajal"] = "+0229876543"
+
+print(contactList)
+
+print(contactList["Shah"])
+
+contactList = ["Shah"] = "+60126789345"
+
+var oldDictValue = contactList.removeValue(forKey: "Kajal")
+
+print(oldDictValue)
+
+print(contactList)
+
+print(contactList)
+
+for (name, contactNumber) in contactList { 
+
+print("\(name) : \(contactNumber)")
+
+}
